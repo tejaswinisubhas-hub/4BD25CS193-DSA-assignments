@@ -1,9 +1,15 @@
 Data Structures and Applications Assignment
+
 Student Details
+
 Name: TEJASWINI S P
+
 USN: 4BD25CS193
+
 Department: Computer Science and Engineering
+
 Subject: Data Structures and Applications
+
 Assignment Programs
 This repository contains 28 C programs from two assignments.
 
